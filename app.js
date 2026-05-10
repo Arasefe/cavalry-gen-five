@@ -231,7 +231,7 @@ function requireAuth(req, res, next) {
 
 const PORT = process.env.PORT || 3005;
 app.listen(PORT, () => {
-  console.log(`cavalry-gen-five   →  http://localhost:${PORT}`);
+  console.log(`cavalry-sso-saml-operations  →  http://localhost:${PORT}`);
   console.log(`SAML Login:           http://localhost:${PORT}/auth/saml`);
   console.log(`ACS URL:              http://localhost:${PORT}/auth/saml/callback`);
   console.log(`SP Metadata:          http://localhost:${PORT}/auth/saml/metadata`);
